@@ -1,4 +1,5 @@
 Airliners
+AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
@@ -12,7 +13,6 @@ HackerNews
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Linktree
 ObservableHQ
 Odysee
@@ -36,6 +36,7 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
