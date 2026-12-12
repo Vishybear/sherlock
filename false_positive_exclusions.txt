@@ -29,12 +29,11 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Strava
-Trakt
 TryHackMe
 Velomania
 Vero
 Wikipedia
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -46,4 +45,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
